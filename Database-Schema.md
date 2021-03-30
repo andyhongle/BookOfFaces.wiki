@@ -18,7 +18,7 @@
 * index on `session_token, unique: true`
 
 
-## `comments`
+## `posts`
 | **column name** | **data type** | **details**                    |
 |:---------------:|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -29,3 +29,13 @@
 
 * `author_id` references `users`
 * index on author_id
+
+## comments
+| **column name** | **date type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | string        | not null                       |
+| `author_id`     | integer       | not null, indexed, foreign key |
+| `post_id`       | integer       | not null, indexed, foreign key |
+| `body`          | string        | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
