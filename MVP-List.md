@@ -1,1 +1,1 @@
-BookOfFaces, a Facebook clone, is a social media application that allows users to create posts, make comments on posts, and add other users as friends.
+BookOfFaces, a Facebook clone, is a social media application that allows users to create posts, make comments replying to posts, and add other users as friends.
