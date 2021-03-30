@@ -47,3 +47,15 @@
 
 ## `friends`
 
+| **column name**   | **date type** | **details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | string        | not null                       |
+| `adder_friend`    | integer       | not null, indexed, foreign key |
+| `accepter_friend` | integer       | not null, indexed, foreign key |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
+
+* `adder_friend` references `users`
+* `accepter_friend` references `users`
+* index on [:adder_friend, :accepter_friend], unique: true
+
