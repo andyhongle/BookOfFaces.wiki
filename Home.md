@@ -4,3 +4,8 @@ Welcome to the Facebook wiki!
 # BookOfFaces Design Documents
 
 [BookOfFaces Live](#)
+* [MVP List](https://github.com/andyhongle/BookOfFaces/wiki/MVP-List)
+* [Database Schema ](https://github.com/andyhongle/BookOfFaces/wiki/Database-Schema)
+* [Sample State](#)
+* [Frontend Routes and Components](#)
+* [Backend Routes](#)
