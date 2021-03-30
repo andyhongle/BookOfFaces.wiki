@@ -28,9 +28,9 @@
 | `updated_at`    | datetime      | not null                       |
 
 * `author_id` references `users`
-* index on author_id
+* index on `author_id`
 
-## comments
+## `comments`
 | **column name** | **date type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | string        | not null                       |
@@ -39,3 +39,8 @@
 | `body`          | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+* `author_id` references `users`
+* post_id' references `posts`
+* index on `author_id`
+* index on `post_id`
