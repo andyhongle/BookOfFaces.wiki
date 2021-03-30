@@ -44,3 +44,6 @@
 * post_id' references `posts`
 * index on `author_id`
 * index on `post_id`
+
+## `friends`
+
