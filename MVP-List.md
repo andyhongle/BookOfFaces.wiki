@@ -1,3 +1,1 @@
-# MVP List
-
-BookOfFaces
+BookOfFaces, a Facebook clone, is a social media application that allows users to publicly
