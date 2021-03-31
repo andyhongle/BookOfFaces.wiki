@@ -6,6 +6,6 @@ Welcome to the Facebook wiki!
 [BookOfFaces Live](#)
 * [MVP List](https://github.com/andyhongle/BookOfFaces/wiki/MVP-List)
 * [Database Schema ](https://github.com/andyhongle/BookOfFaces/wiki/Database-Schema)
-* [Sample State](#)
+* [Sample State](https://github.com/andyhongle/BookOfFaces/wiki/Sample-State)
 * [Frontend Routes and Components](#)
 * [Backend Routes](#)
