@@ -32,7 +32,7 @@
         posts: {
             1: {
                 id: 1,
-                body: 'BookOfFaces is so cool!'
+                body: 'BookOfFaces is so cool!',
                 author_id: 1
             }
         },
@@ -46,7 +46,7 @@
         },
         friends: {
             1: {
-                id: 1
+                id: 1,
                 adder_friend: 1,
                 accepter_friend: 2
             }
