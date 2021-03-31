@@ -11,6 +11,9 @@
 | `bio`             | string        |                           |
 | `education`       | string        |                           |
 | `hometown`        | string        |                           |
+| `relationship`    | string        |                           |
+| `websites`        | string        |                           |
+| `social_links`    | string        |                           |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
