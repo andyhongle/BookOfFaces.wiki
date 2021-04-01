@@ -6,5 +6,6 @@
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `/signup`
-   * `SessionForm`
+* `/newsfeed`
+   * `PostIndex`
+      * `PostIndexItem`
