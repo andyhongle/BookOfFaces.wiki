@@ -9,3 +9,8 @@
 * `/newsfeed`
    * `PostIndex`
       * `PostIndexItem`
+         * `CommentItem`
+* `/users/:userId`
+   * `ProfileCompenent`
+   * `PostIndex`
+      * `PostIndexItem`
