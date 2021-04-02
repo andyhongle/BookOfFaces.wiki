@@ -36,7 +36,7 @@
 ## `comments`
 | **column name** | **date type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| `id`            | string        | not null                       |
+| `id`            | integer       | not null, primary key          |
 | `author_id`     | integer       | not null, indexed, foreign key |
 | `post_id`       | integer       | not null, indexed, foreign key |
 | `body`          | string        | not null                       |
@@ -52,7 +52,7 @@
 
 | **column name**   | **date type** | **details**                    |
 |-------------------|---------------|--------------------------------|
-| `id`              | string        | not null                       |
+| `id`              | integer       | not null, primary key          |
 | `adder_friend`    | integer       | not null, indexed, foreign key |
 | `accepter_friend` | integer       | not null, indexed, foreign key |
 | `created_at`      | datetime      | not null                       |
