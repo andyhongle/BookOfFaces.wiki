@@ -8,7 +8,7 @@
 * `GET /api/users/` - not sure if needed yet...
 * `GET /api/users/:id` - returns current users' information
 * `POST /api/users` - sign up
-* `PATCH /api/users` - edit user information
+* `PATCH /api/users/:id` - edit user information
 
 ## `session`
 * `POST /api/session/` - log in
