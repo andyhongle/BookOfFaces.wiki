@@ -8,7 +8,7 @@
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
 | `email`           | string        | not null                  |
-| `gender`          | string        |                           |
+| `gender`          | string        | not null                  |
 | `birthday`        | string        |                           |
 | `bio`             | string        |                           |
 | `education`       | string        |                           |
@@ -21,6 +21,7 @@
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+* index on `email, unique: true`
 
 
 ## `posts`
