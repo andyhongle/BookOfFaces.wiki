@@ -1,5 +1,6 @@
 Welcome to the Facebook wiki!
 
+[Live link](https://bookoffaces.herokuapp.com/#/)
 
 # BookOfFaces Design Documents
 
