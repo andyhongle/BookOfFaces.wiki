@@ -11,8 +11,8 @@
       * `PostIndexItem`
          * `CommentItem`
 * `/users/:userId`
-   * `ProfileCompenent`
-   * `FriendCompenent`
+   * `ProfileComponent`
+   * `FriendComponent`
    * `PostIndex`
       * `PostIndexItem`
 * `/post/new`
