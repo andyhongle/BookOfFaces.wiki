@@ -47,7 +47,7 @@
 | `updated_at`    | datetime      | not null                       |
 
 * `author_id` references `users`
-* post_id' references `posts`
+* `post_id' references `posts`
 * index on `author_id`
 * index on `post_id`
 
