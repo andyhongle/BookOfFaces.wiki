@@ -26,4 +26,6 @@
 * `PATCH /api/comments` - updates a comment
 * `DELETE /api/comments/:id` - deletes a comment
 
-
+## `friendships`
+* `POST /api/friendships` - creates a friendship
+* `DELETE /api/friendships/:id` - deletes a friendship
