@@ -51,7 +51,7 @@
 * index on `author_id`
 * index on `post_id`
 
-## `friends`
+## `friendships`
 
 | **column name**   | **date type** | **details**                    |
 |-------------------|---------------|--------------------------------|
